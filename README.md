@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Jira MCP Server
 
 A **Model Context Protocol (MCP)** server that enables AI assistants to interact with Jira. Built for the CCTECH Hackathon.
@@ -233,3 +234,7 @@ Built with ❤️ for the CCTECH Hackathon. This project demonstrates the power 
 - The issue might already be in the target status
 - Check the workflow configuration in Jira
 
+=======
+# CCTECH_Hackthon
+AI hackthon within CCTech
+>>>>>>> 051bd89c2a5bf1c4f3bd4aa189b14ec5e8c991b4
